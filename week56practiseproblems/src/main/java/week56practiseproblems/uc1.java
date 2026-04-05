@@ -1,6 +1,4 @@
-// File: wpp61.java
 import java.util.Scanner;
-
 public class uc1 {
     public static void main(String[] args) {
         int[] ages = new int[10];
